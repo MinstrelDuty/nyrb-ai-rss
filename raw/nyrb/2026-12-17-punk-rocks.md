@@ -1,0 +1,23 @@
+---
+source: "NYRB"
+title: "Punk Rocks"
+author: "Walker Mimms"
+url: "https://www.nybooks.com/articles/2026/12/17/punk-rocks-bernhard-schobinger"
+article_date: "2026-12-17"
+captured_at: "2026-11-26T17:58:40Z"
+image_url: "https://www.nybooks.com/wp-content/uploads/2026/11/mimms_1-121726-1200.jpg"
+status: "raw"
+---
+# 正文
+
+Since Helen Drutt’s collection landed there in 2002, the Museum of Fine Arts, Houston, has led a small handful of encyclopedic art museums in the country—including the Dallas Museum of Art, LACMA, and the Museum of Fine Arts, Boston—that integrate jewelry by recent generations of artists into their permanent displays. Drutt’s collection included Otto Künzli’s gold bracelet disguised in rubber, the ephemeral filament pieces of Caroline Broadhead, and six pieces by the Swiss artist Bernhard Schobinger, whose semiprecious junk jewelry scorns the idea of a wearer.
+
+Those six are among the fifty Schobingers in his first US survey, curated by Elizabeth Essner and Cindi Strauss. The first reward of his work is his eye for balance and harmony: a necklace from 1990 resembles the Statue of Liberty’s crown, with five weathered metal spikes pointing down the wearer’s chest between large beads of rose quartz. The second is the punch line: these spikes are the tips of antique lightning rods, so don’t step outside wearing them. An enameled gold cuff from 2002 could be something from ancient Egypt, until you notice the recycle symbol from the cast of the plastic lid from which he cut the shape.
+
+Born in Zurich in 1946, Schobinger attended the School of Applied Arts there, then apprenticed with both the silversmith Kurt Aepli and the jewelry firm Kündig and Co., having written in grade school that “I have great delight in stones, which is why I should like to become a goldsmith.” His early pieces are geometric and clean, with a debt to the hard-edged abstractions of Concrete art, a movement led by the Swiss artist Max Bill. A silver Möbius strip bracelet from 1968 is satisfying, but far from the mess of Schobinger’s best work. We get closer to that in his clever collaborations with the Swiss assemblage artist Franz Eggenschwiler, including a ring from 1977 cast in gold from a stalk of grass twisted around a finger.
+
+In 1970 he opened Galerie Schobinger in Richterswil, on the other side of Lake Zurich, showing Bill and other contemporary Swiss artists, as well as British Pop artists, notably Allen Jones. His own readymade sculptures in tabletop wood and circular saw blades, and his tall monolithic collages of carbon paper from the typewriter era, are today in the collection of the Kunst(Zeug)Haus nearby, beside the rolled foam and glossy paper constructions of Urs Frei and the cardboard sculptures of Ueli Berger. Schobinger fits nicely with their Swiss brand of Arte Povera.
+
+Travels in 1980 brought Schobinger into the punk scenes of New York, London, and West Berlin, whose artists could appreciate his scavenger’s instinct. The best of this show lies between the beautiful presentation of the unworthy materials he found—Coca-Cola bottle shards from the western side of the Berlin Wall (where else?) strung between crystal beads from the nineteenth century, or asphalt and metal from Lower East Side demolition sites bound poetically with wire—and the job of telling a story with those materials. Story runs the risk of getting too literal, especially when Schobinger wants to provoke. In *Cause and Effect (Ursache und Wirkung) Ring* (2002), his response to the September 11 attacks, a tiny bronze airplane crashes into a ring of white gold and malachite as columns of zirconium erupt like clouds of dust.
+
+A punk’s duty is to offend. But is the joke on the punk if he speaks the language of wealth? Sometimes Schobinger is refreshingly aware of his contradictions because they are also social, particularly in militantly clean Switzerland, where the rebellions of Dada can still feel obligatory today. “I’m working for an imaginary wearer,” Schobinger has said, and although photographs of models in this show prove how elegant his creations can be on the neck or the wrist, their materials seem aware of an irony all their own, independent of the bodily canvas and its need to be fancy. The charm bracelet *Liberty, Equality, Fraternity (Liberté, Égalité, Fraternité)* (1997) includes dangling silverware handles, a chip from a brass cymbal, the skull-and-bones embossment from a bottle of poison, and a dog license from 1943. These days Zurich taxes pet owners 160 Swiss francs per dog, per year, to keep public spaces pristine, and, yes, even in 1943 you paid up while the rest of Europe burned.
