@@ -10,15 +10,15 @@ def _workflow_text() -> str:
     return WORKFLOW.read_text(encoding="utf-8")
 
 
-def test_publish_schedule_covers_only_monday_and_thursday_beijing_05_to_08():
+def test_publish_schedule_covers_monday_wednesday_thursday_friday_beijing_05_to_08():
     workflow = _workflow_text()
     cron_lines = re.findall(r"- cron: '([^']+)'", workflow)
 
-    assert cron_lines == ["*/15 21-23 * * 0,3", "0 0 * * 1,4"]
+    assert cron_lines == ["*/15 21-23 * * 0,2,3,4", "0 0 * * 1,3,4,5"]
     assert "0 22 * * 0,3" not in workflow
 
     utc_runs = []
-    for weekday in (0, 3):
+    for weekday in (0, 2, 3, 4):
         for hour in (21, 22, 23):
             utc_runs.extend(
                 datetime(2026, 9, 13 + weekday, hour, 0, tzinfo=timezone.utc)
@@ -27,11 +27,11 @@ def test_publish_schedule_covers_only_monday_and_thursday_beijing_05_to_08():
             )
     utc_runs.extend(
         datetime(2026, 9, 14 + weekday, 0, 0, tzinfo=timezone.utc)
-        for weekday in (0, 3)
+        for weekday in (0, 2, 3, 4)
     )
     beijing_runs = [run.astimezone(timezone(timedelta(hours=8))) for run in utc_runs]
 
-    assert {run.weekday() for run in beijing_runs} == {0, 3}
+    assert {run.weekday() for run in beijing_runs} == {0, 2, 3, 4}
     assert min(run.hour for run in beijing_runs) == 5
     assert max(run.hour for run in beijing_runs) == 8
     assert all(5 <= run.hour <= 8 for run in beijing_runs)
