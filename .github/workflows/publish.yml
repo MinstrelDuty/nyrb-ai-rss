@@ -3,8 +3,8 @@ name: Publish reviewed Sheet articles
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/15 21-23 * * 0,3'
-    - cron: '0 0 * * 1,4'
+    - cron: '*/15 21-23 * * 0,2,3,4'
+    - cron: '0 0 * * 1,3,4,5'
 
 concurrency:
   group: publish-reviewed-articles
